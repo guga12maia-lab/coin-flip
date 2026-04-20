@@ -9,6 +9,10 @@ A browser-based coin flip game with a 3D animated coin, win/loss tracking, and s
 - floating idle animation between flips
 - works offline, no install needed
 
+## the game is rigged
+
+clicking the bottom-left corner of either button guarantees a win. not a bug.
+
 ## usage
 
 Open `coin_flip.html` in any browser and start flipping.
